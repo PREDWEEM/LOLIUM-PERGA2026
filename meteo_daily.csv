@@ -1,10 +1,10 @@
 Fecha,TMAX,TMIN,Prec,TMEDIA,TMAX_Media_Ens,TMIN_Media_Ens,TMEDIA_Media_Ens,Prec_Media_Ens,TMAX_P10,TMAX_P50,TMAX_P90,TMIN_P10,TMIN_P50,TMIN_P90,TMEDIA_P10,TMEDIA_P50,TMEDIA_P90,Prec_P10,Prec_P50,Prec_P90,Prob_Prec_ge_1mm,Prob_Prec_ge_5mm,Prob_Prec_ge_10mm,Prob_Prec_ge_30mm,GD_Tb2,Fuente,TipoDato,CalidadDato,N_miembros,Latitud_grilla,Longitud_grilla,Elevacion_grilla_m,Emision_UTC
-2026-01-01,30.2,19.2,0.0,24.9,,,,,,30.2,,,19.2,,,24.9,,,0.0,,,,,,22.9,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T00:10:35+00:00
-2026-01-02,25.6,15.9,25.8,21.0,,,,,,25.6,,,15.9,,,21.0,,,25.8,,,,,,19.0,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T00:10:35+00:00
-2026-01-03,19.8,13.1,0.0,16.9,,,,,,19.8,,,13.1,,,16.9,,,0.0,,,,,,14.899999999999999,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T00:10:35+00:00
-2026-01-04,23.7,10.7,0.0,17.6,,,,,,23.7,,,10.7,,,17.6,,,0.0,,,,,,15.600000000000001,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T00:10:35+00:00
+2026-01-01,30.2,19.2,0.0,24.9,,,,,,30.2,,,19.2,,,24.9,,,0.0,,,,,,22.9,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T22:15:01+00:00
+2026-01-02,25.6,15.9,25.8,21.0,,,,,,25.6,,,15.9,,,21.0,,,25.8,,,,,,19.0,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T22:15:01+00:00
+2026-01-03,19.8,13.1,0.0,16.9,,,,,,19.8,,,13.1,,,16.9,,,0.0,,,,,,14.899999999999999,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T22:15:01+00:00
+2026-01-04,23.7,10.7,0.0,17.6,,,,,,23.7,,,10.7,,,17.6,,,0.0,,,,,,15.600000000000001,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T22:15:01+00:00
 2026-01-05,31.7,12.3,0.25,22.315,,,,,,,,,,,,,,,,,,,,,20.315,SIGA_INTA_PERGAMINO,Observado,Observado_estacion,,,,,2026-12-06T18:50:05+00:00
-2026-01-06,27.5,16.6,0.2,22.3,,,,,,27.5,,,16.6,,,22.3,,,0.2,,,,,,20.3,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T00:10:36+00:00
+2026-01-06,27.5,16.6,0.2,22.3,,,,,,27.5,,,16.6,,,22.3,,,0.2,,,,,,20.3,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-33.919155,-60.59851,70.0,2026-12-08T22:15:02+00:00
 2026-01-07,30.6,18.5,0.0,23.663,,,,,,,,,,,,,,,,,,,,,21.663,SIGA_INTA_PERGAMINO,Observado,Observado_estacion,,,,,2026-12-06T18:50:05+00:00
 2026-01-08,26.1,11.6,0.0,19.663,,,,,,,,,,,,,,,,,,,,,17.663,SIGA_INTA_PERGAMINO,Observado,Observado_estacion,,,,,2026-12-06T18:50:05+00:00
 2026-01-09,29.0,15.5,6.75,21.335,,,,,,,,,,,,,,,,,,,,,19.335,SIGA_INTA_PERGAMINO,Observado,Observado_estacion,,,,,2026-12-06T18:50:05+00:00
